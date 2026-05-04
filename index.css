@@ -1,0 +1,477 @@
+@font-face {
+  font-family: "ZT Talk";
+  src: url("../simar-computer/src/fonts/ZTTalk-Bold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  background-color: black;
+  font-family: "ZT Talk", sans-serif;
+}
+#navbar a {
+  color: white;
+}
+.brand-logo a {
+  color: white;
+}
+.nav-item a {
+  color: white;
+}
+#navbar {
+  padding: 10px;
+  border-radius: 15px;
+}
+.button-hi {
+  background-color: antiquewhite;
+}
+.hero-h1 {
+  color: white;
+  background-color: #e7ebee;
+}
+#title {
+  color: white;
+}
+
+.box {
+  padding: 0;
+  margin-bottom: 20px;
+}
+.hero-banner img {
+  padding: 0;
+  margin: 0;
+}
+#hero-2 {
+  margin-top: 20px;
+}
+
+/* commitment section */
+
+#Commitment-container{
+  background-color: #e7ebee;
+  border-radius: 6px;
+  padding: 15px;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 55px;
+}
+#Commitment-container h1{
+    background-color: #e7ebee;
+    color:black;
+    text-align: center;
+}
+#Commitment-container p{
+  text-align: center;
+  background: transparent;
+
+}
+#commitment-row{
+  background-color: #e7ebee;
+}
+#commitment-card{
+  background: #e7ebee;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#commitment-card img{
+  background: transparent;
+  height: 40px;
+}
+#commitment-card h4{
+  background: transparent;
+  text-align: center;
+}
+.commitment-btn{
+  background-color: blue;
+  border: none;
+  color: white;
+  padding: 15px;
+}
+.commitment-btn a{
+    display: flex;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+/* category section */
+#component-container {
+  margin-top: 65px;
+}
+.component-h1 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: white;
+}
+.component-h5{
+  background: transparent;
+  color:#3c932e;
+  font-style: italic;
+  margin: 10px 0 20px 0;
+}
+.card-1 {
+  background-color:#181818;
+  color: white;
+  display: flex;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+.card-1 h4 {
+  color:white;
+  margin-bottom: 10px;
+}
+.card-title {
+  background-color: transparent;
+}
+.card-btn {
+  background-color:#3c932e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 90px;
+}
+.card-left {
+  min-width: 60%;
+  background: transparent;
+  flex-direction: column;
+}
+
+.card-left a {
+  text-decoration: none;
+  background: transparent;
+}
+.card-left p {
+  color: grey;
+}
+.card-img {
+  background: transparent;
+  justify-content: end;
+  align-items: center;
+}
+.card-img img {
+  max-height: 15vh;
+  max-width: 12vw;
+}
+.card-2 {
+  background-color:#181818;
+  color: white;
+  border-radius: 5px;
+  display: flex;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+.card-2 h4{
+  color: #9c525a;
+  margin-bottom: 10px;
+}
+.card-3 {
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  margin-bottom: 15px;
+}
+.card-3 h4{
+  color: #5190c1;
+  margin-bottom: 10px;
+}
+.card-4 {
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  margin-bottom: 15px;
+}
+.card-4 h4{
+  color: #a59054;
+  margin-bottom: 10px;
+}
+.card-5 {
+  margin-bottom: 15px;
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+}
+.card-5 h4{
+  color: #6b6bb6;
+  margin-bottom: 10px;
+}
+.card-6 {
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  margin-bottom: 15px;
+}
+.card-6 h4{
+  color: #4c7595;
+  margin-bottom: 10px;
+}
+.card-7 {
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  margin-bottom: 15px;
+}
+.card-7 h4{
+  color: #67598a;
+  margin-bottom: 10px;
+}
+.card-8 {
+  background-color:#181818;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  margin-bottom: 15px;
+}
+.card-8 h4{
+  color: #9c525a;
+  margin-bottom: 10px;
+}
+
+/* mobile viewport */
+
+@media (max-width: 460px) {
+  .card-1,
+  .card-2,
+  .card-3,
+  .card-4,
+  .card-5,
+  .card-6,
+  .card-7,
+  .card-8 {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .card-img {
+    height: 100px;
+    width: 200px;
+    justify-content: center;
+    margin: 5px 0 10px 0;
+  }
+  .card-img img {
+    min-height: 100px;
+    min-width: 130px;
+  }
+  .card-left h4, .card-btn{
+    display: flex;
+    justify-content: center;
+  }
+}
+@media(min-width: 769px ) and (max-width: 1024px){
+  .card-3, .card-4, .card-5{
+    height: 228px;
+  }
+  .card-3 p, .card-4 p, .card-5 p{
+    margin-top: 22px;
+  }
+}
+
+/* browse container */
+.browse-h1{
+  background-color: transparent;
+  padding: 15px;
+  color: white;
+}
+#browse-container{
+  background-color:#252525;
+  margin-top: 65px;
+  color: white;
+  border-radius: 10px;
+}
+#browse-row{
+  background-color:#252525;
+  padding: 10px;
+  border-radius: 10px;
+}
+#browse-col{
+  
+  background-color: #252525;
+}
+.browse-card{
+  padding: 10px;
+  background-color:#181818;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  transition: transform 0.5s ease-in-out;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.browse-card:hover{
+  transform: scale(1.1);
+}
+.browse-card a{
+  background-color: transparent;
+  text-decoration: none;
+}
+.browse-card img{
+  height: 60px;
+  background-color: #181818;
+  margin-top: 16px;
+}
+.browse-card p{
+  background-color: #181818;
+  color: whitesmoke;
+  margin-top: 5px;
+}
+
+/* gaming AD section */
+.more{
+  color: white;
+  border: none;
+  background-color:#3c932e;
+  padding: 10px;
+  
+}
+.more i{
+  transition: transform 0.5s ease;
+  background: transparent;
+  padding: 5px;
+  
+}
+.more:hover{
+  background: transparent;
+  color: #3c932e;
+  border: 0.5px solid #3c932e;
+}
+.more:hover i{
+  transform: rotate(-90deg);
+  color: #3c932e;
+}
+#row-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.ad-card1{
+  grid-row: span 4;
+  border: 1px solid white;
+}
+.ad-card{
+  border: 1px solid white;
+  height: 150px;
+}
+.gaming-ad-h4{
+  color: white;
+  text-align: center;
+  padding: 5px;
+}
+
+/* gaming category */
+.top-gaming-elements h1{
+  color: white;
+}
+.gaming{
+  max-height: 404px;
+  padding: 10px;
+}
+.gaming-specs{
+  border-radius: 6px;
+ background-color: #181818;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-evenly;
+ align-items: center;
+}
+.shop-now{
+  color: white;
+  border: none;
+  background-color:#3c932e;
+  width: 100%;
+}
+.gaming-card-top{
+  height: 200px;
+  width: 180px;
+  background-color: #181818;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gaming img, .gaming p{
+  background: transparent;
+}
+
+.gaming p{
+  padding: 10px;
+  color: white;
+}
+.gaming-card-bottom{
+  background-color: #181818;
+}
+.description{
+   display: -webkit-box;
+  -webkit-line-clamp: 2; /* number of lines you want */
+  -webkit-box-orient: vertical;
+  height: 56px;
+  overflow: hidden;
+}
+
+/* top products section */
+.product-content{
+  background-color: #181818;
+  height: 300px;
+  border-radius: 7px;
+  margin-bottom: 50px;
+}
+.product-content{
+    transition: transform 1s ease ;
+
+}
+.product-content:hover{
+  transform: scale(1.1);
+  box-shadow: rgba(67, 189, 39, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(154, 228, 84, 0.17) 0px 12px 13px, rgba(149, 253, 126, 0.422) 0px -3px 5px;
+}
+.product-card-top{
+  background-color: #181818;
+  padding: 10px;
+  color: white;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.product-card-top img{
+  background-color: #181818;
+  height: 100%;
+}
+.product-card-bottom{
+  background-color: #181818;
+  padding: 10px;
+}
+.product-card-bottom p{
+  background-color: #181818;
+  color: white;
+  margin: 0;
+}
+.desciption{
+     display: -webkit-box;
+  -webkit-line-clamp: 2; /* number of lines you want */
+  -webkit-box-orient: vertical;
+  height: 50px;
+  overflow: hidden;
+}
+
+/* brands section */
+.brands{
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-h1{
+  color: white;
+}
+.brands img{
+  height: 70px;
+}

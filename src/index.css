@@ -1,0 +1,6 @@
+.hero{
+    background-image: url(/simar-computer//src/assets/images/heroimg.jpg);
+    object-fit: cover;
+    background-position: center;
+    height: 100vh;
+}
